@@ -1,0 +1,12 @@
+[
+  { "id": "daily", "name": "Daily English", "arabic": "الإنجليزية اليومية", "icon": "sunny", "color": "#F59E0B" },
+  { "id": "business", "name": "Business English", "arabic": "إنجليزية الأعمال", "icon": "briefcase", "color": "#2563EB" },
+  { "id": "interview", "name": "Interview English", "arabic": "إنجليزية المقابلات", "icon": "people", "color": "#7C3AED" },
+  { "id": "travel", "name": "Travel English", "arabic": "إنجليزية السفر", "icon": "airplane", "color": "#0EA5E9" },
+  { "id": "technology", "name": "Technology English", "arabic": "إنجليزية التقنية", "icon": "hardware-chip", "color": "#334155" },
+  { "id": "expressions", "name": "Common Expressions", "arabic": "تعبيرات شائعة", "icon": "chatbubbles", "color": "#10B981" },
+  { "id": "phrasal-verbs", "name": "Phrasal Verbs", "arabic": "الأفعال المركبة", "icon": "git-merge", "color": "#EC4899" },
+  { "id": "idioms", "name": "Idioms", "arabic": "التعابير الاصطلاحية", "icon": "sparkles", "color": "#F97316" },
+  { "id": "grammar", "name": "Grammar", "arabic": "القواعد", "icon": "school", "color": "#14B8A6" },
+  { "id": "confused", "name": "Frequently Confused Words", "arabic": "كلمات يكثر الخلط بينها", "icon": "git-compare", "color": "#E11D48" }
+]
